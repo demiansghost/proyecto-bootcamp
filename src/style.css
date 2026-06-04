@@ -1,0 +1,78 @@
+.seccion2{
+    background-image: url(../../img/opciones_imagen/f.jpg);
+    height: 600px;
+     background-repeat: no-repeat; 
+     background-size: cover;
+}
+.seccion1{
+    background-image: url(../../img/opciones_imagen/Computadora-Equipo-Home-Studio-1.jpg )  ;
+    height: 600px;
+    background-size: cover;
+    display: flex;
+    justify-content: space-between;
+    padding: 3%;
+}
+.seccion1_2{
+    align-content: center;
+}
+.seccion1_1{
+    align-content: center;
+}
+.titulo{
+    color: aliceblue;
+}
+.seccion1_1 h1{
+    color: aliceblue;
+}
+.seccion1_1 h3{
+    color: aliceblue;
+}
+.seccion1_1 h5{
+    color: aliceblue;
+}
+* p{
+    color: aliceblue;
+}
+.partes_seccion2{
+   height: fit-content;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-items: center;
+   padding: 3%;
+  width: 60%;
+}
+
+.imagen_logo{
+    width: 225px;
+    height: 85px;
+}
+.icono{
+    width: 15%;
+    display: flex;
+    justify-content: center;  
+}
+.icono i{
+   size: 200px;
+}
+.seccion3{
+    background-color: black;
+    height: 100vh;
+    
+}
+.seccion3 h2{
+    
+    color: aliceblue;
+}
+.seccion3_texto{
+    
+    display: grid;
+    flex-direction: column;
+    justify-items: center;
+}
+.seccion3_card{
+    padding: 2%;
+}
+.card{
+    margin: 1%;
+}
